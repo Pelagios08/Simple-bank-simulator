@@ -1,0 +1,40 @@
+{
+    "users": {
+        "dbfvb": {
+            "pin": "16a3e9e922b41fde13be3ae377b18e08d44fb136594e7f9819ff2ac75bab5516",
+            "balance": 213213,
+            "history": [
+                "11.12 16:49  Deposit +213213"
+            ]
+        },
+        "diod": {
+            "pin": "0ffe1abd1a08215353c233d6e009613e95eec4253832a761af28ff37ac5a150c",
+            "balance": 1221,
+            "history": [
+                "11.12 16:50  From fido +1221"
+            ]
+        },
+        "fido": {
+            "pin": "edee29f882543b956620b26d0ee0e7e950399b1c4222f5de05e06425b4c995e9",
+            "balance": 211001,
+            "history": [
+                "11.12 16:50  Deposit +212222",
+                "11.12 16:50  To diod -1221"
+            ]
+        },
+        "bzbwba": {
+            "pin": "edee29f882543b956620b26d0ee0e7e950399b1c4222f5de05e06425b4c995e9",
+            "balance": 12131,
+            "history": [
+                "14.12 11:50  Deposit +12131"
+            ]
+        },
+        "alice": {
+            "pin": "0ffe1abd1a08215353c233d6e009613e95eec4253832a761af28ff37ac5a150c",
+            "balance": 14444,
+            "history": [
+                "17.12 08:45  Deposit +14444"
+            ]
+        }
+    }
+}
